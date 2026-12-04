@@ -4,7 +4,7 @@ export const pizzaMenuApi = createApi({
     reducerPath: "pizzaMenuApi",
 
     baseQuery: fetchBaseQuery({
-        baseUrl: "https://localhost:5001/api/",
+        baseUrl: import.meta.env.VITE_API_URL,
     }),
 
     tagTypes: ["PizzaMenu"],
