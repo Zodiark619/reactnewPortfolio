@@ -6,11 +6,12 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap/dist/js/bootstrap.bundle.min.js";
 import { BrowserRouter } from "react-router-dom";
 import {store} from "./store.js";
-
+import { Toaster } from "sonner";
 import { Provider } from "react-redux";
 createRoot(document.getElementById('root')).render(
     <Provider store={store}>
     <BrowserRouter>
+        <Toaster position="top-right" richColors />
         <App />
     </BrowserRouter>
 
