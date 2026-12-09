@@ -1,9 +1,9 @@
 
 import React, {useEffect, useMemo, useState} from 'react'
 import { useGetRestaurantMenuQuery } from "./restaurantMenuApi.js";
-import { useDispatch, useSelector } from "react-redux"
+import { useDispatch } from "react-redux"
 import {addOrder} from "./restaurantMenuSlice.js";
-import {ToDollar, ValidateStringToNumber} from "../../utils.js";
+import {ToDollar, ValidateStringToNumber} from "../../globalProject/utils.js";
 const RestaurantMenuForm = ({ category }) => {
     const dispatch = useDispatch();
 

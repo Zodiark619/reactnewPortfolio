@@ -1,6 +1,6 @@
 
 import { QRCodeSVG } from "qrcode.react";
-import {ToDollar} from "../../utils.js";
+import {ToDollar} from "../../globalProject/utils.js";
 
 function CheckoutModal({ show, onClose, items, total }) {
     if (!show) return null;

@@ -12,11 +12,11 @@ export const restaurantMenuApi = createApi({
     endpoints: (builder) => ({
         // GET all pizzas
         getRestaurantMenu: builder.query({
-            query: () => "RestaurantMenu",
+            query: () => "Project02RestaurantMenu",
             providesTags: ["RestaurantMenu"],
         }),
         getRestaurantCategory: builder.query({
-            query: () => "RestaurantMenu/Category",
+            query: () => "Project02RestaurantMenu/Category",
             providesTags: ["Category"],
         }),
 

@@ -1,6 +1,10 @@
 import React from 'react'
 import { Link } from "react-router-dom";
+import {useSelector} from "react-redux";
 const Navbar = () => {
+    const { user, isAuthenticated } = useSelector(
+        (state) => state.auth
+    );
     return (
 
         <>
@@ -24,12 +28,28 @@ const Navbar = () => {
                                 <ul className="dropdown-menu">
                                     <li><Link className="dropdown-item" to="/project01">Project 01 Pizza Menu</Link></li>
                                     <li><Link className="dropdown-item" to="/project02">Project 02 Stepper</Link></li>
+                                    <li><Link className="dropdown-item" to="/project03">Project 03 Flazzcard</Link></li>
+                                    <li><Link className="dropdown-item" to="/project04">Project 04 Inventory Management</Link></li>
                                      {/*<li>*/}
                                     {/*    <hr className="dropdown-divider"/>*/}
                                     {/*</li>*/}
                                     {/*<li><a className="dropdown-item" href="#">Something else here</a></li>*/}
                                 </ul>
                             </li>
+                            {isAuthenticated ? (
+                                <li className="nav-item">
+    <span className="nav-link text-light">
+        {user.email}
+    </span>
+                                </li>
+                            ) : (
+                                <li className="nav-item">
+                                    <Link className="nav-link "  to="/login">
+                                        Login
+                                    </Link>
+                                </li>
+                            )}
+
 
                         </ul>
 

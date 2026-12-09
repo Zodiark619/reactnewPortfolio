@@ -2,7 +2,7 @@
 import { useDispatch, useSelector } from "react-redux";
 import StepperComponent from "./StepperComponent.jsx";
 import { removeOrder, resetOrder } from "./restaurantMenuSlice.js";
-import {ToDollar, Total} from "../../utils.js";
+import {ToDollar, Total} from "../../globalProject/utils.js";
 import {useState} from "react";
 import CheckoutModal from "./CheckoutModal.jsx";
 
