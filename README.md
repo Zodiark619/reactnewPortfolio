@@ -32,3 +32,13 @@ using RTK Query to receive API endpoint that contains inventory management json 
 ![Image Project04InventoryManagementCreateOrderAPI](./public/Project04InventoryManagementCreateOrderAPI.png)
 ![Image Project04InventoryManagementGenerate10RandomStockMovement](./public/Project04InventoryManagementGenerate10RandomStockMovement.png)
 ![Image Project04InventoryManagementGenerate10RandomStockMovementAPI](./public/Project04InventoryManagementGenerate10RandomStockMovementAPI.png)
+<br>
+-Project 05 Vending Machine
+<br>
+using RTK Query to receive API endpoint that contains json payload that consisted of orders and products for ecommerce using stripe payment integration webhook for checkout and create payment intent
+<br>
+![Image Project05VendingMachinePage](./public/Project05VendingMachinePage.png)
+![Image Project05VendingMachineStripePaymentForm](./public/Project05VendingMachineStripePaymentForm.png)
+![Image Project05VendingMachinePaymentIntentIncomplete](./public/Project05VendingMachinePaymentIntentIncomplete.png)
+![Image Project05VendingMachineSuccessPage](./public/Project05VendingMachineSuccessPage.png)![Image Project05VendingMachineQRGenerator](./public/Project05VendingMachineQRGenerator.jpeg)
+![Image Project05VendingMachinePaymentIntentComplete](./public/Project05VendingMachinePaymentIntentComplete.png)![Image Project05VendingMachineOrderEntity](./public/Project05VendingMachineOrderEntity.png)![Image Project05VendingMachineOrderAPI](./public/Project05VendingMachineOrderAPI.png)

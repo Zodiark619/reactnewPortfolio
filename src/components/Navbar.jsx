@@ -30,6 +30,7 @@ const Navbar = () => {
                                     <li><Link className="dropdown-item" to="/project02">Project 02 Stepper</Link></li>
                                     <li><Link className="dropdown-item" to="/project03">Project 03 Flazzcard</Link></li>
                                     <li><Link className="dropdown-item" to="/project04">Project 04 Inventory Management</Link></li>
+                                    <li><Link className="dropdown-item" to="/project05">Project 05 Vending Machine</Link></li>
                                      {/*<li>*/}
                                     {/*    <hr className="dropdown-divider"/>*/}
                                     {/*</li>*/}
